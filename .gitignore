@@ -1,0 +1,7 @@
+1.raw_data/
+2.clean_data/
+3.code(crawl-eda-train)/model/*.csv
+5.video/
+*.csv
+.DS_Store
+

@@ -1,0 +1,12 @@
+# Bỏ qua toàn bộ dữ liệu thô và dữ liệu sạch
+1.raw_data/
+2.clean_data/
+
+# Bỏ qua các file .csv nằm trong thư mục code (như file model data)
+3.code(crawl-eda-train)/model/*.csv
+*.csv
+
+# Bỏ qua video và các file rác của hệ thống Mac
+5.video/
+.DS_Store
+
